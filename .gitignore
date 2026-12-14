@@ -1,0 +1,8 @@
+node_modules/
+.dotnet/
+.nuget/
+desktop/bin/
+desktop/obj/
+/*.png
+*.user
+.env*

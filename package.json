@@ -1,0 +1,23 @@
+{
+  "name": "ai-usage",
+  "version": "1.0.0",
+  "description": "A Windows overlay for Codex usage limits and reset times",
+  "scripts": {
+    "test": "tsc && node check.mjs",
+    "start": "node server.mjs",
+    "desktop": "node server.mjs --desktop",
+    "build": "dotnet build desktop -c Release"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
